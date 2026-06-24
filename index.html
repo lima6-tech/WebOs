@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebOS</title>
+  <link rel="stylesheet" type="text/css" href="styles.css" />
+</head>
+
+<body>
+  <div id="taskbar">
+    <p id="branding">WebOS</p>
+    <p id="timeElement">00/00/0000 00:00:00</p>
+  </div>
+
+  <div id="AboutScreen" class="window" style="top: calc(50% - 90px); left: calc(50% - 180px);
+  display: none;">
+    <div class="windowheader">
+      <div class="closebutton" id="closebtn"></div>
+      <p class="headertext">About</p>
+    </div>
+    
+    <div class="window-content">
+      <div id="sidebar"></div>
+      <div id="AboutContent" style="overflow-y: scroll; justify-content: flex-end; padding: 8px;"></div>
+    </div>
+  
+  </div>
+
+  <div id="WelcomeScreen" class="window" style="top: calc(50% - 90px); left: calc(50% - 180px)">
+    <div class="windowheader">
+      <div class="closebutton" id="closebtn"></div>
+      <p class="headertext">Welcome</p>
+    </div>
+    
+    <div class="window-content">
+      <span>Welcome to <strong>WebOS</strong>
+        </br>
+        </br>
+        <span class="welcome-heading" style="font-size: 20px; font-weight: 700; color: var(--active-theme, #000000);">Welcome!</span>
+        </br>
+        </br>
+        This is a random operating system which has a neat, simplistic design, making it perfect as a base template to use to make your own more customised operating system! 
+    </div>
+  
+  </div>
+
+  <div id="PhotoScreen" class="window" style="top: calc(50% - 90px); left: calc(50% - 180px);
+  display: none;">
+    <div class="windowheader">
+      <div class="closebutton" id="closebtn"></div>
+      <p class="headertext">Photos</p>
+    </div>
+    
+    <div class="window-content">
+      <div id="ImageBar"></div>
+      <div id="#MainVeiwer" style="min-height: 0; overflow: hidden; display: flex; flex-direction: column;">
+        <p id="ImageTitle"></p>
+        <img id="ImageContent" src="">
+      </div>
+    </div>
+  
+  </div>
+
+  <div id="SettingsScreen" class="window" style="top: calc(50% - 90px); left: calc(50% - 180px);
+  display: none;">
+    <div class="windowheader">
+      <div class="closebutton" id="closebtn"></div>
+      <p class="headertext">Settings</p>
+    </div>
+    
+    <div id="SettingsContent" class="window-content" style="overflow-y: scroll; display: flex; flex-direction: column; gap: 8px; padding: 12px;">
+      <p style="margin: 0; font-weight: 600; font-size: large;">Settings</p>
+      
+      <p style="margin: 4px 0 2px 0;">Enter custom username:</p>
+      <input type="text" id="username" placeholder="Enter username...">
+
+      <label><input type="checkbox" id="darkModeToggle"> Dark Mode</label>
+
+      <p id="ColourName" style="margin: 12px 0 4px 0;">Theme:</p>
+      <div id="ColourBar"></div>
+    </div>
+  </div>
+
+  <div id="AboutApp" class="desktopApps" data-window="AboutScreen" style="top: 100px; left: 40px; ">
+    <img src="Images/About.png" style="width: 64px; height: 64px; border-radius: 12px;">
+    <p style="margin: 0px; color: #fff; ">About</p>
+  </div>
+
+  <div id="PhotoApp" class="desktopApps" data-window="PhotoScreen" style="top: 100px; left: 120px; ">
+    <img src="Images/Photos.png" style="width: 64px; height: 64px; border-radius: 12px;">
+    <p style="margin: 0px; color: #fff; ">Photos</p>
+  </div>
+
+  <div id="SettingsApp" class="desktopApps" data-window="SettingsScreen" style="top: 100px; left: 200px;">
+    <img src="Images/Settings.png" style="width: 64px; height: 64px; border-radius: 12px;">
+    <p style="margin: 0px; color: #fff; ">Settings</p>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
