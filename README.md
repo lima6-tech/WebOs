@@ -7,9 +7,9 @@ A lightweight, interactive and simplistic web operating system environment built
 ## Key Features
 
 * **Window Management:** Fully draggable application windows with boundary clamping to prevent windows from escaping the viewport bounds. Features a dynamic layering system that moves active windows to the front on click.
-* **Customisation:** * 9 distinct selectable accent themes, as well as live-updating text input that modifies the operating system branding in the taskbar.
+* **Customisation:** 9 distinct selectable accent themes, as well as live-updating text input that modifies the operating system branding in the taskbar.
 * **Dark Mode:** A unified dark mode toggle that dynamically applies a overlay to tint and dim active theme wallpaper backgrounds without hardcoding separate color tables.
-* **Photos App:** * Single-click preview capability within the primary photo viewer. Double-click event listener that creates separate picture windows.
+* **Photos App:** Single-click preview capability within the primary photo viewer. Double-click event listener that creates separate picture windows.
 
 ---
 
